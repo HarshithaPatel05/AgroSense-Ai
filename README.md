@@ -1,73 +1,63 @@
-# React + TypeScript + Vite
+# 🌱 AgroSense AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**AgroSense AI** is a smart agriculture platform that helps farmers and users understand **crop market trends and price predictions** using data visualization and AI-powered insights.
 
-Currently, two official plugins are available:
+The platform provides real-time agricultural information through interactive dashboards and intuitive UI to support better farming and trading decisions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 https://agro-sense-ai.vercel.app
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+* 📊 **Crop Price Prediction Charts**
+  Interactive visualizations showing crop price trends.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* 🌾 **Agricultural Market Insights**
+  Helps understand mandi price fluctuations.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* 🤖 **AI Farming Assistant**
+  Provides intelligent farming suggestions and insights.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+* 📱 **Responsive Design**
+  Works smoothly on desktop and mobile devices.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+* ☁️ **Cloud Deployment**
+  Fully deployed and accessible online.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## 🛠 Tech Stack
+
+* **Frontend:** React + Vite
+* **Styling:** Tailwind CSS
+* **Backend / Database:** Supabase
+* **Charts:** Recharts
+* **Deployment:** Vercel
+
+---
+
+## 📊 Future Improvements
+
+* Integration with real-time mandi price APIs
+* AI-based crop yield prediction
+* Weather-based farming recommendations
+* Farmer marketplace integration
+
+---
+
+## 💡 Project Goal
+
+The goal of AgroSense AI is to build a **smart agri-tech platform** that makes agricultural data more accessible and useful for farmers, researchers, and developers.
+
+---
+
+## 👩‍💻 Author
+
+**Harshitha Patel**
+
+GitHub: https://github.com/HarshithaPatel05
